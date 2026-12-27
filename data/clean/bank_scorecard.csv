@@ -1,0 +1,47 @@
+reliability_rank,bank,months_present,total_volume_mn,weighted_td_pct,weighted_bd_pct,td_failed_mn
+1,axis bank,34,29426.4,0.03,5.71,8.81
+2,hdfc bank,34,50070.3,0.057,5.57,28.52
+3,icici bank,34,24114.7,0.091,4.26,21.88
+4,idfc first bank,34,4057.0,0.098,7.36,3.99
+5,federal bank,34,8647.5,0.127,7.68,11.0
+6,south indian bank,34,2408.4,0.144,5.65,3.46
+7,yes bank,34,5339.8,0.153,9.01,8.18
+8,dbs bank india,34,1024.9,0.166,7.45,1.7
+9,indian bank,34,20822.7,0.176,8.66,36.56
+10,kotak mahindra bank,34,31944.3,0.198,9.04,63.1
+11,city union bank,34,1804.4,0.203,7.9,3.65
+12,bank of baroda,34,44166.7,0.235,9.95,103.83
+13,equitas small finance bank,34,1043.6,0.26,9.24,2.71
+14,uco bank,34,8944.8,0.283,9.94,25.28
+15,indusind bank,34,6983.9,0.302,11.47,21.07
+16,union bank of india,34,40078.1,0.322,8.0,129.03
+17,karnataka bank,34,4699.9,0.327,8.31,15.36
+18,airtel payments bank,34,19914.4,0.352,17.22,70.14
+19,punjab national bank,34,36529.7,0.357,9.46,130.41
+20,canara bank,34,31474.8,0.374,7.78,117.72
+21,karur vysya bank,34,3043.5,0.375,7.14,11.41
+22,au small finance bank,34,2549.3,0.443,11.28,11.29
+23,ujjivan small finance bank,34,1831.9,0.444,9.18,8.12
+24,bank of maharashtra,34,7085.6,0.451,7.47,31.92
+25,state bank of india,34,171773.2,0.474,7.11,814.77
+26,saraswat co-operative bank,34,997.9,0.484,5.61,4.83
+27,fino payments bank,33,7065.4,0.49,15.64,34.63
+28,idbi bank,34,6656.7,0.563,6.99,37.47
+29,tamilnad mercantile bank,34,1794.0,0.568,7.84,10.2
+30,indian overseas bank,34,10677.5,0.598,7.73,63.8
+31,bank of india,34,20197.1,0.687,7.25,138.71
+32,esaf small finance bank,34,1059.2,0.864,4.39,9.16
+33,rbl bank,26,701.9,0.915,7.46,6.43
+34,india post payments bank,34,20488.4,0.929,15.15,190.33
+35,bandhan bank,34,2838.6,0.953,5.45,27.05
+36,jio payments bank,29,1862.5,1.018,17.33,18.97
+37,punjab and sind bank,34,1880.4,1.184,10.06,22.27
+38,central bank of india,34,10361.1,1.204,11.16,124.72
+39,jammu and kashmir bank,34,3138.8,1.281,6.57,40.2
+40,kerala gramin bank,34,1574.3,1.45,6.9,22.83
+41,sarva haryana gramin bank,33,811.6,1.553,7.98,12.6
+42,maharashtra gramin bank,34,1178.6,1.986,13.42,23.4
+43,nsdl payments bank,27,1444.2,2.097,19.63,30.29
+44,karnataka gramin bank,34,1421.8,2.124,10.36,30.2
+45,rajasthan gramin bank,34,1455.2,2.374,13.66,34.55
+46,uttar pradesh gramin bank,33,1793.3,4.735,6.99,84.92

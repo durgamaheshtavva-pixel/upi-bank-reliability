@@ -1,0 +1,8 @@
+bank_category,banks,total_volume_mn,weighted_td_pct,weighted_bd_pct,td_failed_mn
+Gramin / RRB,11,10651.5,2.508,10.25,267.14
+Payments Bank,7,51692.6,0.668,16.05,345.53
+PSU,12,403991.7,0.43,8.06,1739.03
+Small Finance Bank,8,7710.0,0.428,8.75,32.96
+Foreign / Co-operative,4,2638.7,0.36,5.81,9.51
+Private,17,187670.2,0.171,6.68,321.75
+Other,3,4284.1,0.001,0.04,0.05
